@@ -1,15 +1,9 @@
+# Nothing is tracked unless it is listed here.
 *
 !/.gitignore
 !/README.md
-!/src/
-!/tests/
-!/src/nsmbsched/
-!/src/nsmbtas/
-!/src/nsmbsched/*.py
-!/src/nsmbtas/*.py
-!/src/nsmbsched/README.md
-!/src/nsmbtas/README.md
-!/tests/*.py
-!/tests/fixtures/
-!/tests/fixtures/.gitattributes
-!/tests/fixtures/synthetic.txt
+!/assets/
+!/assets/timing-light.svg
+!/assets/timing-dark.svg
+!/tools/
+!/tools/timing_figure.py
